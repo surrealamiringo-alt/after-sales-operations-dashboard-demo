@@ -1,0 +1,383 @@
+.metric-dictionary {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding-bottom: 40px;
+  color: #233149;
+}
+
+.metric-dictionary-download {
+  padding: 24px;
+  border: 1px solid #d7e3f8;
+  border-radius: 16px;
+  background: linear-gradient(120deg, #f0f5ff, #fff 75%);
+}
+
+.metric-dictionary-download-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.metric-dictionary-download-heading h2 {
+  margin: 8px 0;
+  font-size: 22px;
+  line-height: 1.4;
+}
+
+.metric-dictionary-download-heading p,
+.metric-dictionary-download-example p {
+  margin: 0;
+  color: #52627b;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.metric-dictionary-download-button {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 18px;
+  border: 0;
+  border-radius: 10px;
+  background: #365fce;
+  color: #fff;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.metric-dictionary-download-button:hover { background: #294eb4; }
+.metric-dictionary-download-button:focus-visible { outline: 3px solid #8aaaf6; outline-offset: 3px; }
+
+.metric-dictionary-download-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin: 22px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.metric-dictionary-download-steps li { min-width: 0; }
+.metric-dictionary-download-steps strong { display: block; margin-bottom: 6px; font-size: 14px; }
+.metric-dictionary-download-steps span { color: #52627b; font-size: 12px; line-height: 1.7; }
+.metric-dictionary-download-example { padding: 14px 16px; border-radius: 10px; background: #e8effb; }
+.metric-dictionary-download-example strong { display: block; margin-bottom: 5px; font-size: 12px; color: #365f91; }
+.metric-dictionary-download-note { margin: 12px 0 0; color: #6a7890; font-size: 12px; line-height: 1.6; }
+
+@media (max-width: 760px) {
+  .metric-dictionary-download { padding: 18px; }
+  .metric-dictionary-download-heading { align-items: flex-start; flex-direction: column; gap: 16px; }
+  .metric-dictionary-download-heading h2 { font-size: 19px; }
+  .metric-dictionary-download-steps { grid-template-columns: 1fr; gap: 14px; }
+  .metric-dictionary-download-button { width: 100%; }
+}
+
+.metric-dictionary-eyebrow,
+.metric-dictionary-step {
+  color: #5578cf;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.metric-dictionary-section-title p {
+  margin: 0;
+  color: #718098;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.metric-dictionary-contrast,
+.metric-dictionary-primary,
+.metric-dictionary-faq {
+  margin-top: 31px;
+}
+
+.metric-dictionary-section-title {
+  margin: 0 0 15px 2px;
+}
+
+.metric-dictionary-section-title h3 {
+  margin: 5px 0 4px;
+  font-size: 20px;
+  line-height: 1.35;
+  letter-spacing: -.3px;
+}
+
+.metric-dictionary-contrast-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.metric-dictionary-contrast-card {
+  min-width: 0;
+  padding: 23px;
+  border: 1px solid #dfe7f3;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(31, 50, 82, .045);
+}
+
+.metric-dictionary-contrast-card.flow { border-top: 3px solid #ed8a66; }
+.metric-dictionary-contrast-card.cohort { border-top: 3px solid #6589f6; }
+
+.metric-dictionary-contrast-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #72819a;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.metric-dictionary-contrast-card.flow .metric-dictionary-contrast-top svg { color: #e7805e; }
+.metric-dictionary-contrast-card.cohort .metric-dictionary-contrast-top svg { color: #6387e7; }
+
+.metric-dictionary-contrast-card h4 {
+  margin: 13px 0 7px;
+  font-size: 18px;
+}
+
+.metric-dictionary-contrast-card p {
+  margin: 0;
+  min-height: 42px;
+  color: #5d6b81;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.metric-dictionary-timeline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  padding: 13px 14px;
+  border-radius: 9px;
+  background: #f5f7fb;
+  color: #71819b;
+  font-size: 11px;
+}
+
+.metric-dictionary-timeline strong {
+  color: #344b73;
+  font-weight: 800;
+}
+
+.metric-dictionary-timeline span:last-child {
+  margin-left: auto;
+  color: #516a96;
+  font-weight: 700;
+}
+
+.metric-dictionary-key-point {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin-top: 11px;
+  padding: 13px 16px;
+  border: 1px solid #f1dfcf;
+  border-radius: 10px;
+  background: #fff9f2;
+  color: #835634;
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.metric-dictionary-key-point svg { flex: 0 0 18px; margin-top: 1px; }
+
+.metric-dictionary-detail-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  overflow: hidden;
+  border: 1px solid #dfe7f2;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 12px 34px rgba(31, 50, 82, .055);
+}
+
+.metric-dictionary-figure {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  margin: 0;
+  padding: 23px;
+  background: #f7f9fd;
+  border-bottom: 1px solid #e5ebf3;
+}
+
+.metric-location-image {
+  display: block;
+  width: 100%;
+  max-width: 900px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 11px;
+  box-shadow: 0 13px 26px rgba(14, 27, 47, .16);
+}
+
+.metric-dictionary-figure figcaption {
+  width: min(100%, 900px);
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 13px;
+  color: #6e7c91;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.metric-dictionary-definition {
+  min-width: 0;
+  padding: 25px 26px;
+}
+
+.metric-dictionary-formula {
+  padding: 14px 16px;
+  border: 1px solid #dce8ff;
+  border-radius: 10px;
+  background: #f1f6ff;
+}
+
+.metric-dictionary-formula span,
+.metric-dictionary-formula strong { display: block; }
+
+.metric-dictionary-formula span {
+  margin-bottom: 7px;
+  color: #5e80c3;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.metric-dictionary-formula strong {
+  color: #274477;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.metric-dictionary-formula em {
+  padding: 0 4px;
+  color: #5b80d3;
+  font-style: normal;
+}
+
+.metric-dictionary-definition dl { margin: 14px 0; }
+
+.metric-dictionary-definition dl > div {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr);
+  gap: 9px;
+  padding: 10px 0;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.metric-dictionary-definition dt {
+  color: #4770c9;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.metric-dictionary-definition dd {
+  margin: 0;
+  color: #56647a;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.metric-dictionary-example {
+  margin: 3px 0 12px;
+  color: #697992;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.metric-dictionary-confusion {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 9px;
+  background: #fff7ee;
+  color: #775c43;
+  font-size: 11px;
+  line-height: 1.65;
+}
+
+.metric-dictionary-confusion svg { flex: 0 0 17px; margin-top: 1px; color: #c68145; }
+
+.metric-dictionary-open {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 17px;
+  padding: 9px 12px;
+  border: 1px solid #d1defb;
+  border-radius: 8px;
+  background: #f6f9ff;
+  color: #3e68c7;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.metric-dictionary-open:hover { background: #eaf1ff; border-color: #a8c0fa; }
+.metric-dictionary-open:focus-visible,
+.metric-dictionary-faq summary:focus-visible { outline: 3px solid #a5bdff; outline-offset: 2px; }
+
+.metric-dictionary-faq-list { display: grid; gap: 8px; }
+
+.metric-dictionary-faq-list details {
+  overflow: hidden;
+  border: 1px solid #e0e7f0;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.metric-dictionary-faq-list details[open] { border-color: #c5d5f3; }
+
+.metric-dictionary-faq-list summary {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 15px 17px;
+  list-style: none;
+  cursor: pointer;
+  color: #2e3e57;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.metric-dictionary-faq-list summary::-webkit-details-marker { display: none; }
+.metric-dictionary-faq-list summary svg { flex: 0 0 17px; color: #6b8bd7; }
+
+.metric-dictionary-faq-list summary .metric-dictionary-expand {
+  margin-left: auto;
+  flex: 0 0 auto;
+  color: #8293af;
+  transition: transform .18s ease;
+}
+
+.metric-dictionary-faq-list details[open] summary .metric-dictionary-expand {
+  color: #4f76ce;
+  transform: rotate(180deg);
+}
+
+.metric-dictionary-faq-answer {
+  padding: 0 18px 17px 46px;
+  color: #59677c;
+  font-size: 12px;
+  line-height: 1.75;
+}
+
+.metric-dictionary-faq-answer p { margin: 0 0 9px; }
+.metric-dictionary-faq-answer small { color: #7c8ca4; font-size: 11px; }
+
+@media (max-width: 980px) {
+  .metric-dictionary-contrast-grid { grid-template-columns: 1fr; }
+}

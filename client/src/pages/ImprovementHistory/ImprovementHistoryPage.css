@@ -1,0 +1,56 @@
+
+.ih-page{padding:24px;color:#dce7f8}
+.ih-header,.ih-row-between{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.ih-header{margin-bottom:20px}
+.ih-header>div>span{font-size:11px;letter-spacing:2px;color:#87a9db}
+.ih-header h2{font-size:25px;margin:5px 0}
+.ih-page h3{margin:0;font-size:16px}
+.ih-form,.ih-list{background:#101d30;border:1px solid #2e425c;border-radius:12px;padding:20px}
+.ih-fieldset{margin:0;padding:0;border:0;min-width:0}
+.ih-field{display:flex;flex-direction:column;gap:7px;min-width:0;font-size:13px}
+.ih-grid-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:16px 0}
+.ih-grid-three{display:grid;grid-template-columns:.75fr 1.25fr 1.25fr;gap:14px;padding:16px 0;border-top:1px solid #2d4059;border-bottom:1px solid #2d4059}
+.ih-page input:not([type=checkbox]),.ih-page select,.ih-page textarea{width:100%;min-width:0;min-height:40px;padding:9px 11px;border:1px solid #3a536f;border-radius:8px;background:#17283e;color:#e2edff;font:inherit;box-sizing:border-box}
+.ih-page textarea{resize:vertical}
+.ih-page input[readonly]{background:#0e192b;color:#a1c8ff}
+.ih-page button:disabled{opacity:.5;cursor:not-allowed}
+.ih-multiselect{width:100%}
+.ih-multiselect summary{min-height:40px;box-sizing:border-box;width:100%}
+.ih-multiselect .multi-select-menu{z-index:45;min-width:100%;max-width:min(420px,85vw)}
+.ih-multiselect .multi-select-option{white-space:normal}
+.ih-muted{color:#9eb2ce;font-size:12px}
+.ih-issues{position:relative;align-self:start}
+.ih-suggestions{position:absolute;top:71px;left:0;right:0;padding:6px;border:1px solid #405a7c;background:#182a42;border-radius:8px;max-height:250px;overflow:auto;z-index:30;box-shadow:0 8px 24px #0005}
+.ih-suggestions>button{display:block;width:100%;padding:8px 10px;background:transparent;color:#d9e9ff;border:0;text-align:left;border-radius:5px;cursor:pointer}
+.ih-suggestions>button:hover{background:#264674}
+.ih-suggestions>span{display:block;padding:8px;color:#a4b8d4;font-size:12px}
+.ih-tags{display:flex;gap:6px;flex-wrap:wrap}
+.ih-tag{display:inline-flex;align-items:center;gap:4px;background:#1c3658;color:#c9e1ff;border:1px solid #36577f;border-radius:6px;padding:3px 7px;font-size:12px;max-width:100%;overflow-wrap:anywhere}
+button.ih-tag{cursor:pointer}
+.ih-check{display:flex;align-items:center;gap:9px;font-size:13px}
+.ih-check input{accent-color:#6494fb}
+.ih-scope-list{background:#15263c;padding:14px;border-radius:9px;margin:14px 0}
+.ih-scope+.ih-scope{border-top:1px solid #30435b;padding-top:14px;margin-top:14px}
+.ih-scope>strong{font-size:13px}
+.ih-scope .ih-grid-two{margin:10px 0}
+.ih-form-footer{margin-top:18px}
+.ih-error{color:#ffa1ad;margin:10px 0;font-size:13px}
+.ih-success{color:#85dcbb;margin:10px 0;font-size:13px}
+.ih-empty{padding:40px 12px;text-align:center;color:#99aecb}
+.ih-entry{padding:18px 0;border-top:1px solid #2b4059;margin-top:15px}
+.ih-entry-title{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.ih-kind{font-size:11px;color:#a8c8fa;background:#1f3655;border-radius:5px;padding:3px 7px}
+.ih-entry .ih-tags{margin:10px 0}
+.ih-scope-summary{display:flex;gap:12px;flex-wrap:wrap;align-items:center;font-size:13px;padding:5px 0}
+.ih-sn{font-family:Consolas,monospace;font-size:12px;overflow-wrap:anywhere}
+.ih-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ih-actions select{width:auto}
+.ih-page .ih-search{max-width:480px}
+.ih-revisions{background:#14243a;margin-top:12px;padding:14px;border-radius:8px;font-size:13px}
+.ih-revision{display:flex;gap:10px;flex-wrap:wrap;border-top:1px solid #2b4059;padding:10px 0;margin-top:8px}
+.ih-revision time{color:#9eafc9;font-size:12px}
+.ih-revision .ih-sn{flex-basis:100%}
+.improvement-sn-tag{display:inline-flex;gap:6px;align-items:center;background:#3a2b1b;color:#ffcf83!important;border:1px solid #785c32;border-radius:5px;padding:3px 6px;font-size:12px;white-space:nowrap;cursor:pointer;font-family:Consolas,monospace}
+.improvement-sn-tag.historical{background:#192e4a;color:#a9d1ff!important;border-color:#385c86}
+@media(max-width:850px){.ih-grid-three{grid-template-columns:1fr}.ih-page{padding:14px}.ih-form,.ih-list{padding:14px}}
+@media(max-width:550px){.ih-grid-two{grid-template-columns:1fr}.ih-header h2{font-size:22px}}
