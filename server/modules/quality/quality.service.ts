@@ -4623,11 +4623,25 @@ export class QualityService {
   async getTicketEfficiencyDashboard(
     selectedWeek?: string,
   ): Promise<TicketEfficiencyDashboardDto> {
-    if (!this.cloud) throw new ServiceUnavailableException('工单数据源不可用');
-    const sourceResult = await this.cloud.readTicketRecords();
+    const records = Array.from({ length: 84 }, (_, i) => {
+      const day = Math.floor(i / 2);
+      const stamp = (shift: number) => new Date(Date.UTC(2026, 9, 19 + day + shift, 4)).toISOString();
+      const days = i % 5 === 0 ? null : Math.min(1 + (i % 6), 41 - day);
+      return {
+        id: 'demo-' + i, bugCode: 'DEMO-' + (100 + i),
+        product: ['F5PRO', 'FP4', 'F5S'][i % 3],
+        primaryIssue: '软件', secondaryIssue: i % 2 ? '连接' : '配置', tertiaryIssue: '',
+        source: '合成数据', status: days === null ? '跟进中' : '已解决',
+        followUpStatus: '', owner: '示例团队', handler: '成员' + (i % 4 + 1),
+        detail: '模拟工单', followUpRecord: '', createdAt: stamp(0),
+        closedAt: days === null ? null : stamp(days), closeDays: days, detailUrl: '',
+      };
+    });
+    const sourceResult = { records, totalRows: records.length };
     const currentWeek = selectedWeek || undefined;
     if (currentWeek) this.assertWeek(currentWeek);
-    return buildTicketEfficiencyDashboard(sourceResult, currentWeek);
+    const dashboard = buildTicketEfficiencyDashboard(sourceResult, currentWeek);
+    return { ...dashboard, source: { ...dashboard.source, url: '', name: '合成工单' } };
   }
 
   async publishTicketEfficiencyBrief(

@@ -156,7 +156,7 @@ export default function TicketEfficiencyPage({
     <div className="ticket-efficiency-page">
       <div className="ticket-efficiency-toolbar">
         <div>
-          <p>聚焦新增、关闭、积压和关闭周期；具体问题请到飞书工单表查看。</p>
+          <p>通过 84 条模拟工单查看每周新增、关闭、积压和处理周期。</p>
         </div>
         <div className="ticket-actions">
           <select value={week} onChange={(event) => { setWeek(event.target.value); void load(event.target.value); }}>
@@ -184,7 +184,7 @@ export default function TicketEfficiencyPage({
 
         <section className="ticket-section">
           <div className="ticket-section-heading"><div><span>01</span><h2>效率总览</h2></div><em>{dashboard?.source.records ?? 0} 条工单</em></div>
-          {loading ? <div className="ticket-loading">正在读取飞书工单数据…</div> : <div className="ticket-metric-grid">{metrics.map(([label, value, unit]) => <div className="ticket-metric-card" key={String(label)}><span>{label}</span><strong>{value}<small>{unit}</small></strong></div>)}</div>}
+          {loading ? <div className="ticket-loading">正在读取模拟工单数据…</div> : <div className="ticket-metric-grid">{metrics.map(([label, value, unit]) => <div className="ticket-metric-card" key={String(label)}><span>{label}</span><strong>{value}<small>{unit}</small></strong></div>)}</div>}
           {overview && <div className="ticket-health-row"><span>{hasCloseTime ? '数据质量冲突' : '状态未填写'} <b>{hasCloseTime ? overview.statusConflictCount : dashboard?.source.unclassifiedStatusRecords ?? 0}</b> 条</span><span>最新新增 <b>{displayDate(dashboard?.source.latestCreatedAt ?? null)}</b></span><span>最新关闭 <b>{hasCloseTime ? displayDate(dashboard?.source.latestClosedAt ?? null) : '缺少关闭时间'}</b></span></div>}
         </section>
 
