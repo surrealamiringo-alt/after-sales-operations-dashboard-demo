@@ -69,7 +69,7 @@ export default function TicketEfficiencyPage({
         !Array.isArray(result.trend) ||
         !Array.isArray(result.productRanking) ||
         !Array.isArray(result.products) ||
-        !result.source?.url
+        !result.source
       ) {
         throw new Error('工单效率接口返回格式异常，请检查本地服务');
       }
